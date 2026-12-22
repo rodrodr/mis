@@ -65,7 +65,7 @@ It is the only municipal-level, 32-year, survey-anchored (Brazilian Legislative 
 - `Dataverse_Release_v3.0/data/`:
   - panel of 93,872 municipality-years × 61 variables;
   - gender file;
-  - party microdata, 1,589,430 rows;
+  - party microdata, 1,589,513 rows;
   - party placements, 510 party-years with standard errors.
 - `Dataverse_Release_v3.0/documentation/`: Methodological Notes v3.0 (MD/PDF), codebook, summary statistics.
 - `geo/raw/`: IBGE 2024 municipal and state meshes and the IBGE municipality list (immediate regions).
